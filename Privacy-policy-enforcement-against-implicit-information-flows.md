@@ -8,7 +8,7 @@ A sample application is 1_EncodingTrick_for_bh.apk in samples/ directory. This e
 ```
 nc -l 8000
 ```
-3. Run the application.
+3. Run the application on the emulator.
 
 # Apply Smalien to the application
 1. Launch Smalien, and start the analysis with the privacy policy enforcement is checked.
