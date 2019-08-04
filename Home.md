@@ -6,6 +6,8 @@ Investigating how an application handles users’ privacy sensitive information 
 # Setup
 - [Key preparation](https://github.com/h1nayoshi/smalien/wiki/Preparing-a-private-key-for-signing-apks)
 
+# [Usage](https://github.com/h1nayoshi/smalien/wiki/Usage)
+
 # Demonstration
 - [Real-world application analysis](https://github.com/h1nayoshi/smalien/wiki/Real-world-application-analysis)
 - [Privacy policy enforcement against implicit information flows](https://github.com/h1nayoshi/smalien/wiki/Privacy-policy-enforcement-against-implicit-information-flows)
